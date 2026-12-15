@@ -12,3 +12,4 @@ jobs:
           node-version: 24
       - run: node practica-4/fiados.test.js
       - run: node practica-5/enfermo.test.js
+      - run: node practica-9/abonos.test.js
