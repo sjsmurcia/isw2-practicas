@@ -70,3 +70,6 @@ test('dias NaN lanza error', ()=>{
 
 console.log(`\n${pasados} pasaron, ${fallidos} fallaron`);
 
+if (fallidos > 0) {
+    process.exitCode = 1;
+}
